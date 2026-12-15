@@ -332,6 +332,19 @@ export function Browse({ register = false }) {
       ) : (
         <Text style={S.muted}>검색 결과가 없어요</Text>
       )}
+      {!register && (
+        <Text
+          style={{
+            fontSize: 11,
+            color: "#8B95A1",
+            textAlign: "center",
+            marginVertical: 20,
+            lineHeight: 17,
+          }}
+        >
+          본 앱은 각 서비스·기업과 제휴·관련 없는 비공식 사용자 커뮤니티이며, 표시된 서비스명·로고·이미지의 권리는 각 권리자에게 있습니다.
+        </Text>
+      )}
     </Page>
   );
 }
